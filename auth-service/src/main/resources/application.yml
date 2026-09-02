@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:mysql://gateway01.ap-southeast-1.prod.aws.tidbcloud.com:4000/test?sslMode=VERIFY_IDENTITY&requireSSL=true
+    username: 3FsVgwD1bsSMaB3.root
+    password: 7qGGWBBXqfr9e16O
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      connection-timeout: 5000
+      maximum-pool-size: 15
+      max-lifetime: 1800000
+  servlet:
+    multipart:
+      max-file-size: 2MB
+      max-request-size: 2MB
+      file-size-threshold: 2KB
